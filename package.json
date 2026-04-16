@@ -1,0 +1,12 @@
+{
+  "name": "claude-timeline",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dry-run": "bun run src/index.ts --dry-run"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.12"
+  }
+}
